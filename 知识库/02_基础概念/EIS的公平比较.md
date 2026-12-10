@@ -37,6 +37,7 @@
 - [文献37](../03_%E6%96%87%E7%8C%AE%E5%8D%A1%E7%89%87/%E6%96%87%E7%8C%AE37.md)
 - [文献38](../03_%E6%96%87%E7%8C%AE%E5%8D%A1%E7%89%87/%E6%96%87%E7%8C%AE38.md)
 - [性能比较记录表](../04_%E8%AF%BE%E9%A2%98%E8%AE%BE%E8%AE%A1/%E6%80%A7%E8%83%BD%E6%AF%94%E8%BE%83%E8%AE%B0%E5%BD%95%E8%A1%A8.md)
+- [材料与结构路线对比](../04_%E8%AF%BE%E9%A2%98%E8%AE%BE%E8%AE%A1/%E6%9D%90%E6%96%99%E4%B8%8E%E7%BB%93%E6%9E%84%E8%B7%AF%E7%BA%BF%E5%AF%B9%E6%AF%94.md)
 - [资源与协作台账](../04_%E8%AF%BE%E9%A2%98%E8%AE%BE%E8%AE%A1/%E8%B5%84%E6%BA%90%E4%B8%8E%E5%8D%8F%E4%BD%9C%E5%8F%B0%E8%B4%A6.md)
 
 [Obsidian 原始笔记（下载完整库）](../../ear-eeg-knowledge.zip) · [仓库首页](../../README.md)
